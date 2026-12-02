@@ -1,0 +1,119 @@
+{
+  "title": "Aether Seas",
+  "language": [
+    "en"
+  ],
+  "hook": "Sail uncharted seas harness fruits",
+  "game_overview": "Sail three vibrant seas, master 16 elemental fruits, battle island bosses, and train your corsair or warden from Level 1 to 2550.",
+  "artstyle": "anime",
+  "genre": "rpg",
+  "winning_condition": "Ascend through all three Seas to reach Level 2550 and defeat the Abyssal Sovereign raid boss in the Supreme Seas.",
+  "losing_condition": "Health drops to zero in battle or deep water, triggering respawn at your set home island dock while preserving your progression.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape",
+    "portrait"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [
+    "violence"
+  ],
+  "controls": [
+    {
+      "input": "WASD / Arrow Keys / Touch: Left-thumb floating stick (analog XY)",
+      "action": "Move character 360 degrees on land or steer vessels when helming a boat."
+    },
+    {
+      "input": "Mouse Drag or Right-Click Drag / Touch: Right-side camera drag",
+      "action": "Orbit third-person camera around character with terrain collision avoidance; Scroll Wheel zooms."
+    },
+    {
+      "input": "Left Click / Touch: Right-thumb Attack button (tap)",
+      "action": "Execute 4-hit basic weapon or fruit combo chain, or fire ship cannons while sailing."
+    },
+    {
+      "input": "Spacebar / Touch: Right-thumb Jump button (tap)",
+      "action": "Jump and trigger up to 6 mid-air Sky Vault steps once unlocked."
+    },
+    {
+      "input": "Shift or Q / Touch: Right-thumb Dash button (tap)",
+      "action": "Trigger Flash Blink dash with brief invulnerability and afterimage trail."
+    },
+    {
+      "input": "1-4 / Z, X, C, V, F / J, K, T / E / R / M",
+      "action": "Switch hotbar [1-4], cast special skills [Z/X/C/V/F], toggle Ironclad/Farsight Aura [J/K], Race Burst [T], Interact [E], Safe Dock Recall [R], and RPG Menu [M]."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "Map the left thumb to an analog floating stick (XY free movement and steering) rendered as an HTML DOM sibling overlay outside the 3D canvas. Map the right thumb to camera look drag plus up to three compact timed tap buttons (Attack, Jump, Dash) alongside direct taps on the compact hotbar and skill cards, while keeping keyboard and mouse controls active every frame.",
+      "summary": "Left-thumb analog stick and compact right-thumb action buttons rendered outside the 3D canvas."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Three-Sea Open World: Sail freely across 16+ handcrafted islands spanning three progression-gated oceans. 2. Expressive Fruit & Martial Mastery: Combine 16 distinct Aether Fruits, 6 Fighting Styles, 9 Swords, and 5 Guns with Awakening Raids. 3. Bulletproof Responsiveness: Deterministic fixed-timestep physics, swept capsule collisions, and instant dock recall.",
+      "summary": "Seamless ocean exploration, expressive elemental combat, and deep RPG mastery."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Choose the Corsair or Sea Warden faction, accept level-scaled quests from island captains, defeat enemies and bosses with M1 combos and Z/X/C/V/F skills, allocate 3 Stat Points per level across five attributes, roll or find glowing Aether Fruits, spawn ships to cross the seas, and conquer Sea Gates at Levels 700 and 1500.",
+      "summary": "Accept island quests, defeat mobs and bosses, earn EXP and currency, unlock fruits and styles, and sail onward."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "Players equip 4 hotbar slots (Fighting Style, Sword, Aether Fruit, Gun), evolve 5-stage Ironclad Aura (J) and 8-dodge Farsight Instinct (K), unlock Sky Vault and Flash Blink, sail 5 vessel tiers across synchronized waves, enter elemental Awakening Raids for Shards, and battle dynamic Sea Leviathans.",
+      "summary": "16 Aether Fruits, naval sailing, Aura/Instinct systems, Awakening Raids, and Sea Beast events."
+    },
+    {
+      "title": "3D Camera & Movement Alignment",
+      "content": "Three.js right-handed space (+Y up, +X right, -Z forward). Damped over-the-shoulder orbit camera with sphere-cast terrain occlusion prevention and Shift-Lock toggle (Left Alt). Fixed-timestep (1/60s, max delta 0.05s) swept capsule-vs-heightfield and OBB collision with 0.85-unit stair step-up and synchronized wave buoyancy.",
+      "summary": "Third-person damped shoulder orbit camera aligned to Three.js -Z forward conventions."
+    },
+    {
+      "title": "3D Scene & Environment Structure",
+      "content": "Endless animated wave shader with shoreline foam rings, sun specular glints, and boat wake trails. High-intensity directional sun shadows (configurable Ultra HD, Balanced HD, and Mobile Smooth presets) paired with turquoise hemisphere bounce light and cel-shaded 3-band toon ramps. All HUD bars, hotbar, and RPG menus sit cleanly in safe perimeter zones.",
+      "summary": "Sunlit tropical-to-volcanic anime ocean world with high-intensity cel-shaded lighting and Gerstner waves."
+    },
+    {
+      "title": "Characters & Enemies",
+      "content": "Customizable Corsair or Warden fighter with Race variants (Human, Reefkin, Skyborn, Swiftfoot, Mechkin, Shadekin). Over 30 enemy archetypes and 20+ iconic island bosses with telegraphed AoE slams, elemental shields, and loot drops, plus open-ocean Sea Beasts.",
+      "summary": "Articulated anime warrior hero facing progressive island mobs, bosses, and ocean beasts."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Floating directional beacons highlight active quest givers and targets, a top-right compass points toward the next recommended island and spawned fruits, Farsight Aura highlights chests and enemies, and pressing R channels a 1.2-second recall back to the nearest safe harbor dock.",
+      "summary": "Quest beacons, compass navigation, Farsight Instinct dodges, and emergency Safe Dock Recall."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation windups and FOV widening on flights/dashes; continuous elemental aura trails, afterimages, and water-freezing footsteps; 35ms hit-stop frames, damped camera shake, pooled slash ribbons, color-coded floating damage numbers, and synthesized anime ocean BGM and elemental SFX.",
+      "summary": "Hit-stop finishers, trauma camera shake, speed lines, and procedural Web Audio synthesis."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Designed for solo desktop and mobile players chasing max Level 2550, fruit mastery 300, awakened abilities, and high Renown/Valor scores synced with the global leaderboard.",
+      "summary": "Single-player action RPG for fans of open-world sea adventures, boss hunting, and loot mastery."
+    },
+    {
+      "title": "Accessibility",
+      "content": "Instant switching between Ultra HD, Balanced HD, and Mobile Smooth modes, Shift-Lock reticle aim assist, high-contrast damage popups, and automatic input-responsive touch overlay.",
+      "summary": "Three graphics presets, audio mute, lock-on aim assist, and clean auto-detecting touch controls."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Live 3D ocean orbital camera on launch with faction select, Continue Journey detection, in-game RPG menu (M) with Stats/Inventory/Fruits/Haki/Shop/Codes/Settings, and schema-validated auto-save.",
+      "summary": "Live 3D panoramic title screen, save-slot detection, full RPG menu, and 10-second auto-save."
+    }
+  ]
+}
